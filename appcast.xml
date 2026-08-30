@@ -6,12 +6,12 @@
     <language>en</language>
     <item>
       <title>1.1</title>
-      <pubDate>Sun, 30 Aug 2026 14:03:24 -0500</pubDate>
+      <pubDate>Sun, 30 Aug 2026 14:10:37 -0500</pubDate>
       <sparkle:version>8</sparkle:version>
       <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <link>https://github.com/ConceptHouse/menyew-releases/releases/tag/v1.1</link>
-      <enclosure url="https://github.com/ConceptHouse/menyew-releases/releases/download/v1.1/menyew-1.1.zip" type="application/octet-stream" length="5945728" sparkle:edSignature="aASG60Rccq6cGvAsBbLmqnyHkpOY4eH8g7awAcd/jXumYK0DbMGcz8hQWtC7zrrPe8AMypwBPp/xpQxYLPaiDA=="/>
+      <enclosure url="https://github.com/ConceptHouse/menyew-releases/releases/download/v1.1/menyew-1.1.zip" type="application/octet-stream" length="5945689" sparkle:edSignature="M2cMCmfCX8U/G/UMDEe3g2cImbNkamOhCfoLBN6TStlGP11mSz7tixpHKPOa6k/Vp05JbDRnr845InGbV/JMCA=="/>
     </item>
     <item>
       <title>1.0.6</title>
